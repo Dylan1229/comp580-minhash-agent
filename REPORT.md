@@ -9,6 +9,7 @@ COMP 480/580, Assignment 2 · Fanjiang Ye (fy27) · Code: https://github.com/Dyl
 **Subset:** no course API key was available, so following the TA's instruction, every configuration runs on the **first 20 incoming tasks (by `seq`) of each dataset**, i.e. 160 tasks per configuration. The model-free analyses (threshold sweep, content-layer check) use all incoming tasks of all 10 datasets.
 
 **Fixed settings:**
+
 * model `gemini-3.5-flash-lite` (via Vertex AI)
 * unmodified Spartacus harness and unmodified `verify.py`
 * same prompt, tools and task order in every configuration, at most 30 turns, sub-agents off
@@ -115,6 +116,7 @@ When every file of every scenario is read once in order, the layer removes 62 % 
 **Q1. When is task reuse beneficial?** Task reuse pays off when requests repeat and the answer is fully determined by visible, normalisable fields. Docs, configs, hosts and citations are examples: 8–10 of 20 tasks were reused there. A validated duplicate skips the agent entirely, with zero requests and zero tool calls. As a result docs used 85 % fewer tokens. Citations accuracy rose from 70 % to 95 %, because the reused answers had already been verified.
 
 **Q2. Is high similarity sufficient?** No.
+
 * *docs:* `T-b7e9fb` and `H-4b14df` have J = 0.95 and differ only in "in **draft**" vs "in **force**", so the categories differ (policy-draft vs policy-final). The status class in the validation key rejects the match.
 * *code (online):* `T-2f07ad` (SDK-1228) vs `H-bb78f4` (SDK-1570) have J = 1.00 once numbers are masked, but the answers differ. The scenario field in the key rejects the match.
 * *tickets:* `T-c24ed9` and `H-fc4cec` have an equal key and differ in one sentence (password reset vs wrong clock), which changes the answer (R-02 vs R-12). Here J = 0.52 < τ = 0.70 rejects it.
@@ -128,6 +130,7 @@ When every file of every scenario is read once in order, the layer removes 62 % 
 **Q6. Limitations and an improvement.**
 
 Limitations:
+
 * Lexical similarity is not equivalence: paraphrases have J ≈ 0.2, while a one-word flip has J ≈ 0.95.
 * Exact validation is conservative and loses some safe reuse.
 * Estimates on short texts are noisy.
