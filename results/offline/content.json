@@ -1,0 +1,56 @@
+[
+ {
+  "dataset": "hosts",
+  "files": 175,
+  "folded": 151,
+  "chars_original": 439877,
+  "chars_shown": 226968,
+  "saving_pct": 48.4,
+  "overhead_ms_per_file": 1.258
+ },
+ {
+  "dataset": "configs",
+  "files": 212,
+  "folded": 164,
+  "chars_original": 459692,
+  "chars_shown": 224093,
+  "saving_pct": 51.3,
+  "overhead_ms_per_file": 0.845
+ },
+ {
+  "dataset": "code",
+  "files": 283,
+  "folded": 139,
+  "chars_original": 759713,
+  "chars_shown": 288003,
+  "saving_pct": 62.1,
+  "overhead_ms_per_file": 1.113
+ },
+ {
+  "dataset": "threads",
+  "files": 710,
+  "folded": 217,
+  "chars_original": 681171,
+  "chars_shown": 520883,
+  "saving_pct": 23.5,
+  "overhead_ms_per_file": 0.63
+ },
+ {
+  "dataset": "revisions",
+  "files": 198,
+  "folded": 167,
+  "chars_original": 434247,
+  "chars_shown": 240075,
+  "saving_pct": 44.7,
+  "overhead_ms_per_file": 0.921
+ },
+ {
+  "dataset": "logs",
+  "files": 181,
+  "folded": 0,
+  "chars_original": 1375218,
+  "chars_shown": 1375218,
+  "saving_pct": 0.0,
+  "overhead_ms_per_file": 2.866
+ }
+]

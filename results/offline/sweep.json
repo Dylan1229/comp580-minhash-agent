@@ -1,0 +1,2502 @@
+[
+ {
+  "dataset": "tickets",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 26,
+  "correct": 8,
+  "wrong": 18,
+  "lookup_ms_per_task": 0.142
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 22,
+  "correct": 13,
+  "wrong": 9,
+  "lookup_ms_per_task": 0.134
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 27,
+  "correct": 13,
+  "wrong": 14,
+  "lookup_ms_per_task": 0.138
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 22,
+  "correct": 13,
+  "wrong": 9,
+  "lookup_ms_per_task": 0.13
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 21,
+  "correct": 12,
+  "wrong": 9,
+  "lookup_ms_per_task": 0.136
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 19,
+  "correct": 12,
+  "wrong": 7,
+  "lookup_ms_per_task": 0.13
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 20,
+  "correct": 12,
+  "wrong": 8,
+  "lookup_ms_per_task": 0.137
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 19,
+  "correct": 12,
+  "wrong": 7,
+  "lookup_ms_per_task": 0.129
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 12,
+  "wrong": 6,
+  "lookup_ms_per_task": 0.138
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 12,
+  "wrong": 6,
+  "lookup_ms_per_task": 0.134
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.136
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.132
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.136
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.131
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.134
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.132
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.132
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "tickets",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.132
+ },
+ {
+  "dataset": "tickets",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.129
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 12,
+  "correct": 9,
+  "wrong": 3
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 5,
+  "wrong": 2
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0
+ },
+ {
+  "dataset": "tickets",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 23,
+  "correct": 18,
+  "wrong": 5,
+  "lookup_ms_per_task": 0.342
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 14,
+  "wrong": 1,
+  "lookup_ms_per_task": 0.324
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 24,
+  "correct": 18,
+  "wrong": 6,
+  "lookup_ms_per_task": 0.321
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 14,
+  "wrong": 1,
+  "lookup_ms_per_task": 0.314
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.326
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.321
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.314
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.332
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.326
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.327
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.322
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.313
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.316
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.321
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.33
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.267
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.269
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.264
+ },
+ {
+  "dataset": "bugs",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.268
+ },
+ {
+  "dataset": "bugs",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.266
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 10,
+  "wrong": 5
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 13,
+  "correct": 9,
+  "wrong": 4
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 10,
+  "correct": 8,
+  "wrong": 2
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0
+ },
+ {
+  "dataset": "bugs",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 19,
+  "correct": 19,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.323
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 15,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.32
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 19,
+  "correct": 19,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.326
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 15,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.311
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 18,
+  "correct": 18,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.314
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 15,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.328
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.323
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.332
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.329
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.322
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.331
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.329
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.333
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.319
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.326
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.32
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.316
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.312
+ },
+ {
+  "dataset": "docs",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.308
+ },
+ {
+  "dataset": "docs",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 60,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.319
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 18,
+  "correct": 10,
+  "wrong": 8
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 17,
+  "correct": 9,
+  "wrong": 8
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 15,
+  "correct": 8,
+  "wrong": 7
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 12,
+  "correct": 9,
+  "wrong": 3
+ },
+ {
+  "dataset": "docs",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 60,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 24,
+  "correct": 24,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.179
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 22,
+  "correct": 22,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.183
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 24,
+  "correct": 24,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.182
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 22,
+  "correct": 22,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.18
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 21,
+  "correct": 21,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.182
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 21,
+  "correct": 21,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.219
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 21,
+  "correct": 21,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.185
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 21,
+  "correct": 21,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.188
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 18,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.182
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 18,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.184
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 18,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.182
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 18,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.182
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 15,
+  "correct": 15,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.189
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 15,
+  "correct": 15,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.183
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.188
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 14,
+  "correct": 14,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.186
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.183
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.187
+ },
+ {
+  "dataset": "citations",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 70,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.182
+ },
+ {
+  "dataset": "citations",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 70,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.185
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 26,
+  "correct": 14,
+  "wrong": 12
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 24,
+  "correct": 13,
+  "wrong": 11
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 18,
+  "correct": 12,
+  "wrong": 6
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 16,
+  "correct": 12,
+  "wrong": 4
+ },
+ {
+  "dataset": "citations",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 70,
+  "reused": 15,
+  "correct": 12,
+  "wrong": 3
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.155
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.147
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.152
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.151
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.147
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.147
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.147
+ },
+ {
+  "dataset": "hosts",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "hosts",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.147
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 12,
+  "correct": 8,
+  "wrong": 4
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 6,
+  "wrong": 4
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 6,
+  "wrong": 3
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 6,
+  "wrong": 2
+ },
+ {
+  "dataset": "hosts",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 6,
+  "wrong": 2
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.129
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.129
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.125
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.124
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 7,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.125
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "configs",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 13,
+  "correct": 7,
+  "wrong": 6
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 6,
+  "wrong": 2
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 6,
+  "wrong": 2
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 6,
+  "wrong": 1
+ },
+ {
+  "dataset": "configs",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0
+ },
+ {
+  "dataset": "code",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 13,
+  "correct": 13,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.126
+ },
+ {
+  "dataset": "code",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.125
+ },
+ {
+  "dataset": "code",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "code",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "code",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "code",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "code",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "code",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "code",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.131
+ },
+ {
+  "dataset": "code",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "code",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.128
+ },
+ {
+  "dataset": "code",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "code",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.129
+ },
+ {
+  "dataset": "code",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "code",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.127
+ },
+ {
+  "dataset": "code",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.116
+ },
+ {
+  "dataset": "code",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.114
+ },
+ {
+  "dataset": "code",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.114
+ },
+ {
+  "dataset": "code",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.117
+ },
+ {
+  "dataset": "code",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.116
+ },
+ {
+  "dataset": "code",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 16,
+  "correct": 9,
+  "wrong": 7
+ },
+ {
+  "dataset": "code",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 6,
+  "wrong": 5
+ },
+ {
+  "dataset": "code",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 6,
+  "wrong": 5
+ },
+ {
+  "dataset": "code",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 5,
+  "wrong": 2
+ },
+ {
+  "dataset": "code",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 5,
+  "wrong": 2
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.154
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.151
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.153
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 10,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.151
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.151
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.152
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.151
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 4,
+  "correct": 4,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.15
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 4,
+  "correct": 4,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.151
+ },
+ {
+  "dataset": "threads",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 4,
+  "correct": 4,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.149
+ },
+ {
+  "dataset": "threads",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 4,
+  "correct": 4,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.148
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 10,
+  "correct": 6,
+  "wrong": 4
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 5,
+  "wrong": 2
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 4,
+  "wrong": 2
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 4,
+  "wrong": 2
+ },
+ {
+  "dataset": "threads",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 4,
+  "wrong": 2
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 11,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.17
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.165
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.171
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.167
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.166
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.166
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.166
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.167
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.172
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.167
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.166
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.166
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.169
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.167
+ },
+ {
+  "dataset": "revisions",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "revisions",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.168
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 14,
+  "correct": 8,
+  "wrong": 6
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 6,
+  "wrong": 5
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 6,
+  "wrong": 2
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 5,
+  "wrong": 1
+ },
+ {
+  "dataset": "revisions",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 5,
+  "wrong": 1
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.164
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.161
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.2,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 12,
+  "correct": 12,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.16
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.2,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.104
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.3,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.1
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.3,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.098
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.4,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.1
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.4,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.1
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.5,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.101
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.5,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 9,
+  "correct": 9,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.103
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.6,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.102
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.6,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.102
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.7,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.103
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 8,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.103
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.8,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.103
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 6,
+  "correct": 6,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.102
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.9,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.102
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.1
+ },
+ {
+  "dataset": "logs",
+  "tau": 1.0,
+  "key_bucket": true,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.102
+ },
+ {
+  "dataset": "logs",
+  "tau": 1.0,
+  "key_bucket": false,
+  "tasks": 40,
+  "reused": 5,
+  "correct": 5,
+  "wrong": 0,
+  "lookup_ms_per_task": 0.103
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.7,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 12,
+  "correct": 8,
+  "wrong": 4
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.8,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 6,
+  "wrong": 5
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.85,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 11,
+  "correct": 6,
+  "wrong": 5
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.9,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 8,
+  "correct": 5,
+  "wrong": 3
+ },
+ {
+  "dataset": "logs",
+  "tau": 0.95,
+  "key_bucket": false,
+  "validate": false,
+  "tasks": 40,
+  "reused": 7,
+  "correct": 5,
+  "wrong": 2
+ }
+]

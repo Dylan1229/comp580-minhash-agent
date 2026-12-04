@@ -1,0 +1,102 @@
+[
+ {
+  "dataset": "tickets",
+  "key_equal_pairs": 53,
+  "same_answer": 8,
+  "diff_answer": 45,
+  "max_sim_diff_answer": 0.648,
+  "min_sim_same_answer": 0.117,
+  "suggested_tau": 0.7,
+  "policy_tau": 0.7
+ },
+ {
+  "dataset": "bugs",
+  "key_equal_pairs": 17,
+  "same_answer": 2,
+  "diff_answer": 15,
+  "max_sim_diff_answer": 0.328,
+  "min_sim_same_answer": 0.289,
+  "suggested_tau": 0.38,
+  "policy_tau": 0.4
+ },
+ {
+  "dataset": "docs",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "citations",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "hosts",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "configs",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "code",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "threads",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "revisions",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ },
+ {
+  "dataset": "logs",
+  "key_equal_pairs": 0,
+  "same_answer": 0,
+  "diff_answer": 0,
+  "max_sim_diff_answer": null,
+  "min_sim_same_answer": null,
+  "suggested_tau": 0.0,
+  "policy_tau": 0.0
+ }
+]
